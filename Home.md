@@ -1,4 +1,4 @@
-# ConsoleApps15: Isabelle Thorpe 22031922
+# ConsoleApps15: Isabelle Thorpe - 22031922
 
 ### Computing and Web Development | CO453 - Application Programming - C#
 
@@ -9,4 +9,5 @@
 [App02: Body Mass Index Calculator](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/wiki/App02:-Body-Mass-Index-Calculator)
 
 [App03: Student Marks](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/wiki/App03:--Student-Marks)
-[]()
+
+[App04: Social Network - Inheritence](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/wiki/App04:--Social-Network---Inheritance)
