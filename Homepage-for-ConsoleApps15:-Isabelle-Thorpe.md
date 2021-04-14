@@ -1,9 +1,7 @@
 
-### Computing and Web Development
+### Computing and Web Development | CO453 - Application Programming - C#
 
-### CO453 - Application Programming - C#
-
-### Coursework Assessment Part A
+**Coursework Assessment Part A**
 
 
 
