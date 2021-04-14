@@ -10,4 +10,4 @@
 
 [App03: Student Marks](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/wiki/App03:--Student-Marks)
 
-[App04: Social Network - Inheritence](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/wiki/App04:--Social-Network---Inheritance)
+[App04: Social Network Inheritance](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/wiki/App04:--Social-Network---Inheritance)
