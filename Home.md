@@ -5,6 +5,8 @@
 **Coursework Assessment Part A**
 
 [App01: Distance Converter](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/wiki/App01:-Distance-Converter)
+
 [App02: Body Mass Index Calculator](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/wiki/App02:-Body-Mass-Index-Calculator)
-[]()
+
+[App03: Student Marks](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/wiki/App03:--Student-Marks)
 []()
