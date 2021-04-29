@@ -22,7 +22,7 @@ The Application does:
 
 ## Unit Testing: (24 Marks)
 <p float="left">
-<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%201.jpeg" width="400"/><img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%202.jpeg" width="400"/>
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%201.jpeg" width="200"/><img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%202.jpeg" width="200"/>
 </p>
 
 
