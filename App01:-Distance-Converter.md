@@ -18,7 +18,7 @@ The Application does:
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Class%20diagram.jpg" width="400"/>
 
 ## Console Testing: Screen Shots (16 Marks)
-<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Console%20Testing.jpeg" width="400"/>
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Console%20Testing.png" width="400"/>
 
 ## Unit Testing: (24 Marks)
 <p float="left">
