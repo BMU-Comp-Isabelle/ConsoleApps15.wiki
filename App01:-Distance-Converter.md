@@ -21,12 +21,9 @@ The Application does:
 ![Screen Shot](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Console%20Testing.jpeg)
 ## Unit Testing (24 Marks)
 
-![Unit Testing]<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%201.jpeg" width="300"/>
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%201.jpeg" width="400"/><img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%202.jpeg" width="400"/>
 
 
-
-![Unit Testing](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%201.jpeg)
-![Unit Testing](https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%202.jpeg)
 
 
 ## Testing: Black Box (30 Marks)
