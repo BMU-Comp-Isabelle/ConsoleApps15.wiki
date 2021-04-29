@@ -19,10 +19,11 @@ The Application does:
 
 ## Console Testing: Screen Shots (16 Marks)
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Console%20Testing.jpeg" width="400"/>
-## Unit Testing (24 Marks)
-<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%201.jpeg" width="400"/>|<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%202.jpeg" width="400"/>
 
-
+## Unit Testing: (24 Marks)
+<p float="left">
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%201.jpeg" width="400"/><img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Unit%20Testing%202.jpeg" width="400"/>
+</p>
 
 
 ## Testing: Black Box (30 Marks)
