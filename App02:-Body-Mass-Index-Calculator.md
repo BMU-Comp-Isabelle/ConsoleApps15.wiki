@@ -48,6 +48,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/Unit%20Testing.jpg" width="600"/>
 
+## Invalid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid unit selection between imperial and metric | choice = "yes" | Error Message | Error Message | Error Message: "INVALID NUMBER" |
+| 02 | Invalid unit when entering inches | choice = 56 | Error Message | Error Message | Error Message: "Number must be between 0-12" |
+| 03 | Invalid number when entering feet | choice = "feet" | Error Message | Error Message | Error Message: "INVALID NUMBER" |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
