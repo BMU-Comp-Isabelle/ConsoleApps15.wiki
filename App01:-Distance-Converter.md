@@ -15,7 +15,7 @@ The Application does:
 ### Stage 3
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
-<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Class%20diagram.jpg" width="400"/>
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Class%20diagram.jpg"/>
 
 ## Console Testing: Screen Shots (16 Marks)
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App01/Images/Console%20Testing.png" width="400"/>
