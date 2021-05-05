@@ -31,7 +31,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/Class%20Diagram.jpg" width="400"/>
-### Console Screen Shots (12 Marks)
+### Console Screen Shot (12 Marks)
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/Console%20Screen%20Shot.jpg" width="400"/>    
 ### Web Screen Shots (12 Marks)
    
