@@ -33,10 +33,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/Class%20Diagram.jpg" width="400"/>
 ## Testing
 ### Console Screen Shots (12 Marks)
-<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/Console%20Screen%20Shot.jpg" width="400"/> 
-
-*Please replace these examples*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/Console%20Screen%20Shot.jpg" width="400"/>    
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
 
