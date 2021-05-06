@@ -59,7 +59,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Extension: Asks the user if they would like to run BMI calculator again
 2. Extension: Extra testing - Blackbox Error testing/ Validation checks
-3. Extension: Customised Colour Lines (used for BAME) message, setup in Console Helper
+3. Extension: Customised Colour Lines (used for BAME message), setup in Console Helper
 4. Improvement: Could use restrictions of decimal places users can input
 5. Improvement: Be able to exit after the calculation and go back to the home menu (to chose between Distance Converter and BMI Calculator
 6. Improvement: Web interface started but incomplete / not fully functional
