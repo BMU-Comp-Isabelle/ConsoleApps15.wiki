@@ -31,6 +31,14 @@ The first version of this application will allow a tutor to enter a single mark 
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
+
+## Invalid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid unit when entering > 100 for marks | choice = "101" | Error Message | Error Message | Error Message: "Number must be between 0-100" |
+| 02 | Invalid unit when entering < 0 for marks | choice = -1 | Error Message | Error Message | Error Message: "Number must be between 0-100" |
+| 03 | Invalid unit when entering marks | choice = "ten" | Error Message | Error Message | Error Message: "INVALID NUMBER" |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
