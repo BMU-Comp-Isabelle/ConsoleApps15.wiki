@@ -20,10 +20,10 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram (12 Marks)
-<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/UML_CaseDiagram.jpeg" width="500"/>
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/UML_CaseDiagram.jpeg" width="650"/>
 
 ### UML: Class Diagram (16 Marks)
-<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/UML_ClassDiagram.jpeg" width="500"/>
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/UML_ClassDiagram.jpeg" width="650"/>
 
 ## Testing
 ### Example Screen Shots (36 Marks)
