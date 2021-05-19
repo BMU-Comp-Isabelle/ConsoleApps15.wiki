@@ -30,7 +30,7 @@ The first version of this application will allow a tutor to enter a single mark 
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
 
 ### Results of Unit Testing (44 Marks)
-<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/unitTestingSS.jpeg" width="400"/>
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/unitTestingSS.jpeg" width="250"/>
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
