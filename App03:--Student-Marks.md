@@ -36,7 +36,7 @@ The first version of this application will allow a tutor to enter a single mark 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid unit when entering > 100 for marks | choice = "101" | Error Message | Error Message | Error Message: "Number must be between 0-100" |
-| 02 | Invalid unit when entering < 0 for marks | choice = -1 | Error Message | Error Message | Error Message: "Number must be between 0-100" |
+| 02 | Invalid unit when entering < 0 for marks | choice = "-1" | Error Message | Error Message | Error Message: "Number must be between 0-100" |
 | 03 | Invalid unit when entering marks | choice = "ten" | Error Message | Error Message | Error Message: "INVALID NUMBER" |
 
 ## Evaluation (20 Marks)
