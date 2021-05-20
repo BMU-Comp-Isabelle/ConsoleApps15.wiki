@@ -26,7 +26,7 @@ The first version of this application will allow a tutor to enter a single mark 
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/UML_ClassDiagram.jpeg" width="650"/>
 
 ## Testing
-### Example Screen Shots (36 Marks)
+### Console Screen Shots (36 Marks)
 <p float="left">
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/Console1.jpeg" width="300"/>
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/Console2.jpeg" width="300"/>
@@ -34,13 +34,14 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ### Results of Unit Testing (44 Marks)
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/unitTestingSS.jpeg" width="250"/>
+It has been noted that the Unit Testing for "Grade Profile" has been set up correctly but however is not working
 
 ## Blackbox Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | 0 = Grade F | Input = "0" | Grade F - Fail | Grade F - Fail | |
 | 02 | 50 = Grade C | choice = "50" | Grade C - II-2 | Grade C - II-2 | |
-| 03 | 100 = Grade A  | choice = "100" | Grade A - 1st | Grade A - 1st | Error Message: "Number must be between 0-100" |
+| 03 | 100 = Grade A  | choice = "100" | Grade A - 1st | Grade A - 1st | |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
