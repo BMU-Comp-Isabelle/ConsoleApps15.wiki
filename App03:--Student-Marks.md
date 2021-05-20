@@ -35,6 +35,13 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing (44 Marks)
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/unitTestingSS.jpeg" width="250"/>
 
+## Blackbox Testing
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | 0 = Grade F | Input = "0" | Grade F - Fail | Grade F - Fail | |
+| 02 | 50 = Grade C | choice = "50" | Grade C - II-2 | Grade C - II-2 | |
+| 03 | 100 = Grade A  | choice = "100" | Grade A - 1st | Grade A - 1st | Error Message: "Number must be between 0-100" |
+
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -44,8 +51,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension: Added extra Enumeration names
+2. Improvement: Add Web App version
+3. Improvement: Would be much more efficient if able to "go back" to a student already marked throughout the list
+4. Improvement: Would like to be able to exit at any time and go to the home menu
+5. Limitation: Not a great deal of user-friendly formatting within the Console
