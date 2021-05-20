@@ -35,7 +35,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing (44 Marks)
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/unitTestingSS.jpeg" width="250"/>
 
-It has been noted that the Unit Testing for "Grade Profile"
+It has been noted that the Unit Testing for "Grade Profile"<br>
 has been set up correctly but however is not working
 
 ## Blackbox Testing
