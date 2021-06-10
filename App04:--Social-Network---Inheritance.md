@@ -32,10 +32,10 @@ The user can:-
 
 ## Testing (18 marks)
 
-# Post Comment
+### Post Comment
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Add%20Comment.png" width="300"/>
 
-# Post Image
+### Post Image
 
 
 
