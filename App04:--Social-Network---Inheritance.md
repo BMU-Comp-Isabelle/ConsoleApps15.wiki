@@ -36,15 +36,35 @@ The user can:-
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Add%20Comment.png" width="300"/>
 
 ### Post Image
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Add%20Comment.png" width="300"/>
 
+### Display All Posts
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Display%20All%20Posts.png" width="300"/>
 
+### Like
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Like%20Post.png" width="300"/>
+
+### Unlike
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Unlike%20Post.png" width="300"/>
+
+### Add comment on Post
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Add%20Comment%20on%20Post.png" width="300"/>
+
+### Display User's Post
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Display%20Users%20Post.png" width="300"/>
+
+### Display Posts in Time Range
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Display%20Posts%20in%20Time%20Range.png" width="300"/>
+
+### Remove Post
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Remove%20Post.png" width="300"/>
 
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension: Used a Parse in DisplayTimeRangePost()
+2. Improvement: Create Web version
+3. Improvement: Show specific message/ image posted directly after being posted
+4. Improvement: Display actual comments on Newsfeed/ View All Posts
+5. Improvement: Notification Centre
