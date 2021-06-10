@@ -31,7 +31,14 @@ The user can:-
 <img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Class%20Diagram.png" width="650"/>
 
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+
+# Post Comment
+<img src="https://github.com/BMU-Comp-Isabelle/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/Add%20Comment.png" width="300"/>
+
+# Post Image
+
+
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
